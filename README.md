@@ -1,5 +1,7 @@
 # School_Management_System
 
+**Developed by: Basant Saini**
+
 ## 📋 Project Overview
 
 A comprehensive full-stack web application designed to streamline and automate school administrative operations. This system provides role-based access for students, teachers, and administrative staff, enabling efficient management of academic records, attendance tracking, grade management, and institutional operations.
@@ -604,6 +606,12 @@ Contributions are welcome! Please follow these steps:
 ## 📝 License
 
 This project is developed as a capstone project for educational purposes.
+
+## 👨‍💻 Developer
+
+**Basant Saini**
+- GitHub: [@Basant1Saini](https://github.com/Basant1Saini)
+- Project Repository: [School_Management_System](https://github.com/Basant1Saini/School_Management_System)
 
 ## 📧 Contact & Support
 
